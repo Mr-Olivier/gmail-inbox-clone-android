@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inbox"
+        android:icon="@android:drawable/ic_dialog_email"
+        android:title="Inbox" />
+
+    <item
+        android:id="@+id/nav_shopping"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Shopping" />
+
+    <item
+        android:id="@+id/nav_receipts"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Receipts" />
+
+    <item
+        android:id="@+id/nav_subscriptions"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Subscriptions" />
+
+    <item
+        android:id="@+id/nav_more"
+        android:icon="@android:drawable/ic_menu_more"
+        android:title="More" />
+</menu>
